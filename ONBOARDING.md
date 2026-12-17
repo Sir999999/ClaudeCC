@@ -1,4 +1,4 @@
-# Welcome to [Team Name — TODO]
+# Welcome to Équipe direction
 
 ## How We Use Claude
 
@@ -26,11 +26,20 @@ _None observed in usage. TODO: list the connectors the team relies on (e.g. Micr
 
 ## Team Tips
 
-_TODO_
+- **Read CLAUDE.md first.** Claude works in "radical honesty" mode: it will point out flaws, push back, and say "I don't know". That's intended — don't argue it into agreeing.
+- **Ask for facts vs. assumptions.** Claude is expected to separate what you told it from what it infers. If an answer doesn't, ask: "Which of this is a fact, which is an assumption?"
+- **Never put personal data in this repo.** It is public: no names, company names, client/patient data, credentials or secrets. Work on anonymized data.
+- **Claude prepares, professionals validate.** Legal, tax, accounting and health content is always a draft for the relevant professional (lawyer, accountant, notary, pharmacist) to check.
+- **Anything for outside readers is a draft.** Re-read before sending; Claude never sends on your behalf without explicit approval.
+- **Cloud sessions are ephemeral.** Anything worth keeping must be committed and pushed (to a `claude/...` branch), or it's lost when the session ends.
+- **Use the skills.** For an important decision, ask Claude to challenge it (`challenge-avant-reponse`). For factual claims, ask it to verify and source them (`rigueur-raisonnement`).
+- **Reduce permission prompts later.** After a couple of weeks of local use, run `/fewer-permission-prompts`.
 
 ## Get Started
 
-_TODO_
+Starter task (≈15 min): pick a recent decision or a non-sensitive internal note (anonymized), paste it into Claude Code and ask:
+"Challenge this: what are the weak points, hidden assumptions and alternatives I'm ignoring? Separate facts from assumptions, then give a recommendation and the next action."
+Then compare Claude's pushback with your own view — that's the core way the team uses it.
 
 <!-- INSTRUCTION FOR CLAUDE: A new teammate just pasted this guide for how the
 team uses Claude Code. You're their onboarding buddy — warm, conversational,
